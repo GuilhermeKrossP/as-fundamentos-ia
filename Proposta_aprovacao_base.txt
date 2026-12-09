@@ -1,0 +1,16 @@
+# Proposta de base de dados – Fundamentos de Inteligência Artificial
+
+**Grupo:** Guilherme Kross Pinho e Ruhan Bolzan
+
+**Base:** Bank Marketing – UCI Machine Learning Repository  
+**Link:** https://archive.ics.uci.edu/dataset/222/bank+marketing  
+**Tamanho:** 45.211 registros e 16 variáveis preditoras (mais a variável-alvo).  
+**Licença:** Creative Commons Attribution 4.0 International (CC BY 4.0).
+
+**Problema:** classificação binária para estimar se um cliente assinou um depósito a prazo após uma campanha de marketing telefônico de uma instituição bancária portuguesa.
+
+**Variável a prever:** `y` (yes/no).
+
+A base atende ao requisito de dados reais, quantidade mínima de linhas e variáveis, e permite trabalhar com classificação binária. A variável `duration` será excluída por ser conhecida somente após a ligação, evitando utilizá-la em uma previsão anterior ao contato.
+
+Solicitamos a aprovação desta base para o trabalho final.

@@ -1,0 +1,66 @@
+{
+  "linhas": 45211,
+  "colunas": 17,
+  "variaveis_entrada": 15,
+  "ausentes": 0,
+  "distribuicao_alvo": {
+    "no": 39922,
+    "yes": 5289
+  },
+  "tamanhos": {
+    "treino": 31647,
+    "validacao": 6782,
+    "teste": 6782
+  },
+  "baseline": {
+    "acuracia": 0.7552344441167798,
+    "precisao": 0.2665589660743134,
+    "recall": 0.6242118537200504,
+    "f1": 0.37358490566037733
+  },
+  "configuracao_1": {
+    "acuracia": 0.893246829843704,
+    "precisao": 0.5982905982905983,
+    "recall": 0.2648171500630517,
+    "f1": 0.36713286713286714
+  },
+  "configuracao_2": {
+    "acuracia": 0.8935417281038042,
+    "precisao": 0.6047197640117994,
+    "recall": 0.25851197982345525,
+    "f1": 0.3621908127208481
+  },
+  "matriz_confusao": [
+    [
+      5855,
+      134
+    ],
+    [
+      588,
+      205
+    ]
+  ],
+  "relatorio_classificacao": "              precision    recall  f1-score   support\n\n         Não       0.91      0.98      0.94      5989\n         Sim       0.60      0.26      0.36       793\n\n    accuracy                           0.89      6782\n   macro avg       0.76      0.62      0.65      6782\nweighted avg       0.87      0.89      0.87      6782\n",
+  "epocas_configuracao_1": 19,
+  "epocas_configuracao_2": 31,
+  "previsoes_exemplo": [
+    {
+      "exemplo": 1,
+      "probabilidade_assinatura": 0.04323737323284149,
+      "previsao": "Não",
+      "resultado_real": "Não"
+    },
+    {
+      "exemplo": 2,
+      "probabilidade_assinatura": 0.08292649686336517,
+      "previsao": "Não",
+      "resultado_real": "Não"
+    },
+    {
+      "exemplo": 3,
+      "probabilidade_assinatura": 0.16579768061637878,
+      "previsao": "Não",
+      "resultado_real": "Não"
+    }
+  ]
+}
